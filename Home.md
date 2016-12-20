@@ -2,5 +2,5 @@
 
 ## Proposals
 
- * [Configuration Format](proposals/config)
- * [Plugin Architecture](proposals/plugins)
+ * [Configuration Format](proposals-config)
+ * [Plugin Architecture](proposals-plugins)
