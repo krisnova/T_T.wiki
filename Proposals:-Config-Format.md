@@ -6,9 +6,10 @@ The configuration format has three parts: the IRC connection details, the variou
 
 There is a 1-to-1 mapping between a bot and the server it connects to. 
 
- * `irc.server.hostname` - Hostname of the IRC server to connect to
- * `irc.server.port` - Port of the IRC server to connect to
- * `irc.server.tls.*` - TLS details (TODO: TBD)
+ * `irc.server.hostname` - Hostname of the IRC server to connect to.
+ * `irc.server.port` - Port of the IRC server to connect to.
+ * `irc.server.tls.*` - TLS details (TODO: TBD).
+ * `irc.server.defaultRooms` - Default rooms to join.
 
 ## Action Configurations
 
