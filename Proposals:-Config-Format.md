@@ -1,10 +1,10 @@
 # Config Format
 
-The configuration format is two parts: the IRC connection details, the various bot actions, and the authentication and authorization.
+The configuration format has three parts: the IRC connection details, the various bot actions, and the authentication/authorization.
 
 ## IRC Connection Configuration
 
-There is a 1 to 1 mapping between a bot and the server it connects to. 
+There is a 1-to-1 mapping between a bot and the server it connects to. 
 
  * `irc.server.hostname` - Hostname of the IRC server to connect to
  * `irc.server.port` - Port of the IRC server to connect to
